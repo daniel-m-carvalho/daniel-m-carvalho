@@ -6,7 +6,6 @@
 I like the kind of problem where something works *sometimes* and nobody knows why.
 These days that means making Android Automotive builds pass certification for an automotive OEM in Gothenburg:
 chasing flaky tests, building the tools I wish already existed, and automating anything I've had to do by hand twice.
-I'm also finishing an MSc in Software & Computer Engineering at ISEL (Lisbon).
 
 ## 🚗 What I'm working on
 
