@@ -45,4 +45,4 @@ I'm also finishing an MSc in Software & Computer Engineering at ISEL (Lisbon).
 
 ## 📫 Say hi
 
-✉️ danielmartinhodecarvalho@gmail.com. Happy to talk about automotive software, test automation, or very large trees.
+✉️ danielmartinhodecarvalho@gmail.com.
