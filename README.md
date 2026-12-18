@@ -1,7 +1,7 @@
 # Hi, I'm Daniel 👋
 
 **Software Engineer · Android Automotive · Test automation & CI**
-📍 A Portuguese engineer in Gothenburg, swapping pastéis de nata for kanelbullar 🇵🇹 → 🇸🇪
+📍 A Portuguese engineer in Gothenburg 🇵🇹 → 🇸🇪
 
 I like the kind of problem where something works *sometimes* and nobody knows why.
 These days that means making Android Automotive builds pass certification for an automotive OEM in Gothenburg:
