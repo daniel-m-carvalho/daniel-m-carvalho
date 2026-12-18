@@ -37,4 +37,4 @@ and finishing an MSc in Software & Computer Engineering at ISEL (Lisbon).
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · ✉️ danielmartinhodecarvalho@gmail.com
+✉️ danielmartinhodecarvalho@gmail.com
