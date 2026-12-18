@@ -34,8 +34,8 @@ I'm also finishing an MSc in Software & Computer Engineering at ISEL (Lisbon).
 
 - 👾 Creating bugs since 2020, and getting better at catching them (it's literally my job now).
 - 🎓 I was a teaching assistant at ISEL and still enjoy explaining things, which is probably why my projects have long READMEs.
-- 🌱 Currently learning: _<something you're learning right now>_
-- 🎲 Outside of code: _<a hobby or two: football, hiking, cooking, gaming…>_
+- 🌱 Currently: learning C++ and reading about quantum computation
+- 🎲 Outside of code: I enjoy gaming, read and play football and Tennis
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daniel-m-carvalho/daniel-m-carvalho/output/github-contribution-grid-snake-dark.svg">
