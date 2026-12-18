@@ -1,86 +1,41 @@
-<h1 align="left">Hi 👋! My name is Daniel Carvalho and I'm a young developer, from Portugal!</h1>
+# Daniel Carvalho
 
-###
+**Software Engineer · Android Automotive · Test automation & CI**
+📍 Gothenburg, Sweden · 🇵🇹 from Lisbon
 
-<br clear="both">
+I build tools that make testing and delivery of automotive software faster and more reliable.
+Currently certifying Android Automotive (AAOS) builds with Google's xTS suites for an automotive OEM in Gothenburg,
+and finishing an MSc in Software & Computer Engineering at ISEL (Lisbon).
 
-<h2 align="left">🙋About me</h2>
+## What I'm working on
 
-###
+- **Automotive software validation** — certifying user builds against xTS/BFG, analysing failures and
+  making CI results trustworthy by reducing flaky tests.
+- **Test automation** — local and CI-integrated tooling that removes manual steps, including a CLI that
+  injects VHAL signals into user builds over Protobuf, replacing a manual workflow.
+- **PhyloDelta** — my MSc thesis: comparing phylogenetic trees with hundreds of thousands of leaves in the browser.
 
-<br clear="both">
+## Featured projects
 
-<p align="left">👾 Creating bugs since 2020!<br>📚 I'm currently learning how to be a software engineer!<br>🎯 Goals: Learn a litle of every area of interest!<br>🎲 Fun fact: I still don't know wich area is my favorite!<br>📫 How to reach me: danielmartinhodecarvalho@gmail.com </p>
+| Project | What it is | Stack |
+|---|---|---|
+| [**PhyloDelta**](https://github.com/daniel-m-carvalho/PhyloDelta) | Side-by-side comparison of very large phylogenetic trees in the browser; the server sends only screen-sized summaries that expand on demand. Application Note under review at *Bioinformatics* (OUP). | TypeScript · React · Python · FastAPI · C++ · Docker |
+| **SVLC** | Service Virtualization based on Linux Containers: a library that automates provisioning and orchestration of services on Podman pods and Kubernetes clusters. | Java · Maven/Gradle · Podman · Kubernetes |
+| [**neuron_lib**](https://github.com/daniel-m-carvalho/neuron_lib) | Modular AI library: neural networks, reinforcement learning (SARSA, Q-Learning, Dyna-Q) and automatic reasoning (A*, RTAS, wavefront planning). | Python · NumPy |
 
-###
+## Tech
 
-<br clear="both">
-
-<h2 align="left">⚙Skills</h2>
-
-###
-
-<br clear="both">
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/android/3DDC84" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=spring" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/ubuntu/E95420" height="40" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ps" height="40" alt="adobephotoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="flutter logo"  />
-</div>
-
-###
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=daniel-m-carvalho&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=daniel-m-carvalho&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<br clear="both">
+**Languages:** Kotlin · Java · Python · C/C++ · TypeScript · Bash
+**Automotive & embedded:** Android Automotive OS · VHAL · xTS · embedded systems
+**Infra & CI:** GitHub Actions · Docker · Podman · Kubernetes · Linux
+**Backend & data:** Spring Boot · FastAPI · PostgreSQL
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daniel-m-carvalho/daniel-m-carvalho/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daniel-m-carvalho/daniel-m-carvalho/output/github-contribution-grid-snake.svg">
+  <img alt="Daniel's GitHub contribution grid eaten by a snake" src="https://raw.githubusercontent.com/daniel-m-carvalho/daniel-m-carvalho/output/github-contribution-grid-snake.svg">
 </picture>
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · ✉️ danielmartinhodecarvalho@gmail.com
