@@ -13,14 +13,13 @@ and finishing an MSc in Software & Computer Engineering at ISEL (Lisbon).
   making CI results trustworthy by reducing flaky tests.
 - **Test automation** — local and CI-integrated tooling that removes manual steps, including a CLI that
   injects VHAL signals into user builds over Protobuf, replacing a manual workflow.
-- **PhyloDelta** — my MSc thesis: comparing phylogenetic trees with hundreds of thousands of leaves in the browser.
 
 ## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | [**PhyloDelta**](https://github.com/daniel-m-carvalho/PhyloDelta) | Side-by-side comparison of very large phylogenetic trees in the browser; the server sends only screen-sized summaries that expand on demand. Application Note under review at *Bioinformatics* (OUP). | TypeScript · React · Python · FastAPI · C++ · Docker |
-| **SVLC** | Service Virtualization based on Linux Containers: a library that automates provisioning and orchestration of services on Podman pods and Kubernetes clusters. | Java · Maven/Gradle · Podman · Kubernetes |
+| [**SVLC**](https://github.com/daniel-m-carvalho/Service_virtualization_based_on_linux_containers) | Service Virtualization based on Linux Containers: a library that automates provisioning and orchestration of services on Podman pods and Kubernetes clusters. | Java · Maven/Gradle · Podman · Kubernetes |
 | [**neuron_lib**](https://github.com/daniel-m-carvalho/neuron_lib) | Modular AI library: neural networks, reinforcement learning (SARSA, Q-Learning, Dyna-Q) and automatic reasoning (A*, RTAS, wavefront planning). | Python · NumPy |
 
 ## Tech
